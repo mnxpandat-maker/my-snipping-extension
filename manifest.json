@@ -1,0 +1,17 @@
+{
+  "manifest_version": 3,
+  "name": "Headline Translator",
+  "version": "1.0.0",
+  "description": "Select a headline on the page and get the English headline in a popup, copied automatically.",
+  "permissions": ["activeTab", "scripting", "storage", "clipboardWrite"],
+  "host_permissions": ["https://generativelanguage.googleapis.com/*"],
+  "background": { "service_worker": "background.js" },
+  "action": { "default_title": "Translate headline (Alt+T)" },
+  "options_page": "options.html",
+  "commands": {
+    "start-capture": {
+      "suggested_key": { "default": "Alt+T" },
+      "description": "Select a headline and translate it"
+    }
+  }
+}
